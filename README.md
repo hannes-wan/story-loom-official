@@ -13,6 +13,16 @@ Write industry-formatted screenplays, cast distinct bundled offline voices to ev
 
 [Download Community Edition](https://hannes-software.com/story-loom/download/) · [Product guide](https://hannes-software.com/story-loom/) · [Help](https://hannes-software.com/story-loom/help/) · [Report a bug](https://github.com/hannes-wan/story-loom-official/issues/new?template=bug_report.yml)
 
+<!-- HANNES_STUDIO_HERO_START -->
+### Hear & See It Live — Zero Subscription, 100% Offline
+
+**Native offline Fountain screenplay editor with multi-character neural table-read voice casting and formatted script PDF export.**
+
+[![Watch Interactive Audio A/B Demo](https://img.shields.io/badge/▶_Hear_Live_Audio_A%2FB-Watch_Walkthrough-2563eb?style=for-the-badge)](https://hannes-software.com/watch/story-loom/?utm_source=github&utm_medium=readme&utm_campaign=story-loom-hero) [![YouTube Short](https://img.shields.io/badge/YouTube-10s_Ear_Test-dc2626?style=for-the-badge&logo=youtube)](https://hannes-software.com/watch/story-loom/)
+
+[![story-loom desktop workbench](https://hannes-software.com/assets/story-loom/screenshots/write-screenplay-01-ddf9ba416b.webp)](https://hannes-software.com/watch/story-loom/?utm_source=github&utm_medium=readme&utm_campaign=story-loom-hero)
+<!-- HANNES_STUDIO_HERO_END -->
+
 ## Download Story Loom 0.1.1
 
 | Platform | Package | Use it when |
