@@ -1,7 +1,8 @@
 **Story Loom Community Edition is free to download and use.**
 
-Story Loom 0.1.2 refines the offline screenplay editor and local Kokoro TTS table-read studio with mix-core voice staging and resizable SplitPane ergonomics.
+Story Loom ships with the Vocal Forge voice processor for its offline screenplay table reads.
 
-- Integrates mix-core voice and ambience bus staging for cleaner multi-character offline screenplay table reads.
-- Refines resizable SplitPane script editor, cast-voice inspector, and playback transport controls across 10 languages.
-- Synchronizes native desktop installers and Store packages on version 0.1.2.
+- Open the bundled Vocal Forge editor inside Story Loom to adjust the voice effect chain for the Virtual Roundtable.
+- Reopen a saved project with the effect shipped in the installer and export the table read as stereo WAV.
+
+For features and platform downloads, see the official [Story Loom product page](https://hannes-software.com/story-loom/).

@@ -13,15 +13,13 @@ Write industry-formatted screenplays, cast distinct bundled offline voices to ev
 
 [Download Community Edition](https://hannes-software.com/story-loom/download/) · [Watch demo](https://hannes-software.com/watch/story-loom/) · [Product guide](https://hannes-software.com/story-loom/) · [Help](https://hannes-software.com/story-loom/help/) · [Report a bug](https://github.com/hannes-wan/story-loom-official/issues/new?template=bug_report.yml)
 
-## Download Story Loom 0.1.2
+## Download Story Loom 0.1.3
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [story-loom-0.1.2-linux-x64.AppImage](https://github.com/hannes-wan/story-loom-official/releases/download/v0.1.2/story-loom-0.1.2-linux-x64.AppImage) | Portable Linux desktop package |
-| Linux x64 (DEB) | [story-loom-0.1.2-linux-x64.deb](https://github.com/hannes-wan/story-loom-official/releases/download/v0.1.2/story-loom-0.1.2-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
-| Linux x64 (RPM) | [story-loom-0.1.2-linux-x64.rpm](https://github.com/hannes-wan/story-loom-official/releases/download/v0.1.2/story-loom-0.1.2-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
-| macOS universal | [story-loom-0.1.2-macos-universal.dmg](https://github.com/hannes-wan/story-loom-official/releases/download/v0.1.2/story-loom-0.1.2-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [story-loom-0.1.2-windows-x64-setup.exe](https://github.com/hannes-wan/story-loom-official/releases/download/v0.1.2/story-loom-0.1.2-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [story-loom-0.1.3-linux-x64.AppImage](https://github.com/hannes-wan/story-loom-official/releases/download/v0.1.3/story-loom-0.1.3-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [story-loom-0.1.3-macos-universal.dmg](https://github.com/hannes-wan/story-loom-official/releases/download/v0.1.3/story-loom-0.1.3-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [story-loom-0.1.3-windows-x64-setup.exe](https://github.com/hannes-wan/story-loom-official/releases/download/v0.1.3/story-loom-0.1.3-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/story-loom/download/).
 
@@ -85,31 +83,37 @@ Optional licensed workflows are available for people who need the expanded featu
 
 ### Screenplay Write workspace with character voice casting
 
-![Screenplay Write workspace with character voice casting — Story Loom](https://hannes-software.com/assets/story-loom/screenshots/write-screenplay-01-af81dba629.webp)
+![Screenplay Write workspace with character voice casting — Story Loom](https://hannes-software.com/assets/story-loom/screenshots/write-screenplay-01-f5c59c95bc.webp)
 
 The unified Courier Prime screenplay editor showing Scene Headings, Action, Character, Dialogue, Parentheticals, Transitions, scene sidebar, and per-character offline Kokoro-82M voice assignments.
 
 ### Synchronized multi-character table read in Listen
 
-![Synchronized multi-character table read in Listen — Story Loom](https://hannes-software.com/assets/story-loom/screenshots/listen-table-read-01-d36a67ca6d.webp)
+![Synchronized multi-character table read in Listen — Story Loom](https://hannes-software.com/assets/story-loom/screenshots/listen-table-read-01-92123d33c2.webp)
 
 Live multi-character table read with active-line follow, per-segment cache indicators, Cursor/Scene/Whole playback scopes, speed control, and Pronunciation Overrides running locally on CPU.
 
+### Adjust Vocal Forge during a table read
+
+![Adjust Vocal Forge during a table read — Story Loom](https://hannes-software.com/assets/story-loom/screenshots/vocal-forge-editor-01-d91e63aa57.webp)
+
+Open the bundled vocal processor for a character and edit its effects during local playback.
+
 ### Virtual Roundtable Stage stereo soundstage
 
-![Virtual Roundtable Stage stereo soundstage — Story Loom](https://hannes-software.com/assets/story-loom/screenshots/virtual-roundtable-stage-01-cda3e52b7a.webp)
+![Virtual Roundtable Stage stereo soundstage — Story Loom](https://hannes-software.com/assets/story-loom/screenshots/virtual-roundtable-stage-01-155c16ee43.webp)
 
 The floating Virtual Roundtable Stage lets writers drag characters around a live stereo table, audition individual seats, switch room presets, and adjust Room Ambience in real time.
 
 ### Scene Outline with beat summaries and metrics
 
-![Scene Outline with beat summaries and metrics — Story Loom](https://hannes-software.com/assets/story-loom/screenshots/scene-outline-01-c5dfa8ba29.webp)
+![Scene Outline with beat summaries and metrics — Story Loom](https://hannes-software.com/assets/story-loom/screenshots/scene-outline-01-53f660a404.webp)
 
 Reorderable scene cards displaying dialogue line counts, participating cast badges, beat summaries, script runtime estimates, and one-click scene table-read playback.
 
 ### Shared-engine Courier Prime PDF preview
 
-![Shared-engine Courier Prime PDF preview — Story Loom](https://hannes-software.com/assets/story-loom/screenshots/pdf-preview-01-f64599aabc.webp)
+![Shared-engine Courier Prime PDF preview — Story Loom](https://hannes-software.com/assets/story-loom/screenshots/pdf-preview-01-c2a8002ae6.webp)
 
 Exact US Letter and A4 screenplay pagination rendered directly from Story Loom's shared PDF engine so what you inspect on screen matches the exported text-selectable PDF page for page.
 
