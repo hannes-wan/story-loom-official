@@ -1,17 +1,17 @@
 # Story Loom
 
 [![Community Edition: Free](https://img.shields.io/badge/Community_Edition-Free-16a34a?style=for-the-badge)](https://hannes-software.com/story-loom/download/)
-[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/story-loom/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/story-loom/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/story-loom/)
+[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/story-loom/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/story-loom/download/) [![macOS](https://img.shields.io/badge/macOS-Desktop-64748b?style=flat-square&logo=apple)](https://hannes-software.com/story-loom/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/story-loom/)
 
-> Write your screenplay in standard Courier Prime format and hear every character speak aloud offline.
+> Write your screenplay. Hear every character offline.
 
-Free Community Edition offline screenplay editor with bundled Kokoro-82M multi-character AI table reads, stereo Virtual Roundtable Stage, and PDF or WAV export.
+Free Community Edition offline screenplay editor with bundled multi-character voice table reads, Courier Prime formatting, Virtual Roundtable Stage, and PDF/FDX/WAV.
 
 Write industry-formatted screenplays, cast distinct bundled offline voices to every character, stage dialogue in a live stereo Virtual Roundtable, and export searchable Courier Prime PDFs, 24 kHz WAV table reads, Fountain, and Final Draft FDX without cloud uploads or subscriptions.
 
 **Story Loom Community Edition is free to download and use.** Full offline screenplay writing, Scene Outline, multi-character Kokoro-82M table reads, Virtual Roundtable Stage stereo seating, Pronunciation Overrides, and live PDF preview free forever.
 
-[Download Community Edition](https://hannes-software.com/story-loom/download/) · [Product guide](https://hannes-software.com/story-loom/) · [Help](https://hannes-software.com/story-loom/help/) · [Report a bug](https://github.com/hannes-wan/story-loom-official/issues/new?template=bug_report.yml)
+[Download Community Edition](https://hannes-software.com/story-loom/download/) · [Watch demo](https://hannes-software.com/watch/story-loom/) · [Product guide](https://hannes-software.com/story-loom/) · [Help](https://hannes-software.com/story-loom/help/) · [Report a bug](https://github.com/hannes-wan/story-loom-official/issues/new?template=bug_report.yml)
 
 ## Download Story Loom 0.1.2
 
@@ -28,6 +28,7 @@ Checksums, installation notes, and the complete platform matrix live on the [off
 
 - **Windows:** Windows 10 or Windows 11 on x64.
 - **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE (AppImage, DEB, and RPM packages).
+- **macOS:** a current 64-bit macOS release.
 - **Disk space:** a few hundred megabytes free for the application and its bundled resources.
 
 ## Why Story Loom exists
@@ -124,7 +125,7 @@ Story Loom is a desktop workflow. Your working files stay on the machine unless 
 
 ## Frequently asked questions
 
-> **Community scope:** Community Edition keeps screenplay writing, outlining, voice casting, multi-character table reads, Virtual Roundtable Stage, and PDF preview free and offline; saving .storyloom projects and exporting PDF, WAV, Fountain, and FDX require a licensed edition.
+> **Community scope:** Community Edition keeps screenplay writing, outlining, voice casting, multi-character offline table reads, Virtual Roundtable Stage, and PDF preview free; saving .storyloom projects and exporting PDF, WAV, Fountain, and FDX require a licensed edition.
 
 <details>
 <summary><strong>Does Story Loom upload my screenplay to the cloud for AI voices?</strong></summary>
