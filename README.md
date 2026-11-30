@@ -20,6 +20,7 @@ Write industry-formatted screenplays, cast distinct bundled offline voices to ev
 | Linux x64 (APPIMAGE) | [story-loom-0.1.2-linux-x64.AppImage](https://github.com/hannes-wan/story-loom-official/releases/download/v0.1.2/story-loom-0.1.2-linux-x64.AppImage) | Portable Linux desktop package |
 | Linux x64 (DEB) | [story-loom-0.1.2-linux-x64.deb](https://github.com/hannes-wan/story-loom-official/releases/download/v0.1.2/story-loom-0.1.2-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
 | Linux x64 (RPM) | [story-loom-0.1.2-linux-x64.rpm](https://github.com/hannes-wan/story-loom-official/releases/download/v0.1.2/story-loom-0.1.2-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
+| macOS universal | [story-loom-0.1.2-macos-universal.dmg](https://github.com/hannes-wan/story-loom-official/releases/download/v0.1.2/story-loom-0.1.2-macos-universal.dmg) | macOS disk image |
 | Windows x64 | [story-loom-0.1.2-windows-x64-setup.exe](https://github.com/hannes-wan/story-loom-official/releases/download/v0.1.2/story-loom-0.1.2-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/story-loom/download/).
