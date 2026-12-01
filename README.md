@@ -71,7 +71,7 @@ Preview exact US Letter or A4 pagination from the shared layout engine, then exp
 - Import and export Fountain 1.1 and basic Final Draft (.fdx) with explicit compatibility reporting, and verify US Letter or A4 pagination in the built-in Courier Prime PDF preview.
 - Write, outline, cast voices, and rehearse unlimited table reads free in Community Edition; unlock project saving and PDF/WAV/Fountain/FDX export with an optional license.
 
-[Fountain-to-FDX handoff example](examples/interchange/README.md) pairs two exports of the same scene so collaborators can check scene numbers, character cues, and author notes.
+[Fountain-to-FDX handoff example](examples/interchange/README.md) pairs two exports of the same short script so collaborators can check scene numbers, character cues, and author notes.
 
 ## Community Edition is genuinely useful
 
