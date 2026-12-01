@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "id": "9b1327c9-95a0-459e-b197-bf342af486c8",
+  "title": "The Last Letter",
+  "metadata": {
+    "author": "Story Loom Sample",
+    "credit": "",
+    "source": "",
+    "draft_date": "",
+    "contact": "",
+    "notes": "",
+    "extra_title_entries": []
+  },
+  "blocks": [
+    {
+      "id": "11609524-f34c-4cce-bfb5-e7a1356449bc",
+      "content": {
+        "type": "SceneHeading",
+        "text": "INT. EMPTY STATION - NIGHT",
+        "number": "1",
+        "forced": false
+      }
+    },
+    {
+      "id": "9ef612e3-dcfe-4c87-b217-02156b63d5a7",
+      "content": {
+        "type": "Action",
+        "text": "A clock ticks above the platform. The rain grows louder.",
+        "forced": false
+      }
+    },
+    {
+      "id": "31a586ea-ee64-40a3-b1c4-d4e3bb57578a",
+      "content": {
+        "type": "Character",
+        "id": "19a9b805-4a41-4ab1-ace7-141efd5bfc84",
+        "raw_name": "ETHAN",
+        "dual": false,
+        "forced": false
+      }
+    },
+    {
+      "id": "efa7e5b6-f0b2-4237-934e-64b10584b8d4",
+      "content": {
+        "type": "Dialogue",
+        "speaker": "19a9b805-4a41-4ab1-ace7-141efd5bfc84",
+        "text": "Is anyone here?"
+      }
+    },
+    {
+      "id": "dcc055fd-e4bb-42e0-a651-94272257a559",
+      "content": {
+        "type": "Character",
+        "id": "a5cf8b4e-f4dd-4d9f-91f3-57eab127d2ce",
+        "raw_name": "LUNA",
+        "extension": "(O.S.)",
+        "dual": false,
+        "forced": false
+      }
+    },
+    {
+      "id": "6d5a97c5-8566-498d-a7b1-ebb17b85ffae",
+      "content": {
+        "type": "Dialogue",
+        "speaker": "a5cf8b4e-f4dd-4d9f-91f3-57eab127d2ce",
+        "text": "Wait!"
+      }
+    },
+    {
+      "id": "8cd8a4ca-186c-4e00-9af5-7a5615623655",
+      "content": {
+        "type": "Character",
+        "id": "19a9b805-4a41-4ab1-ace7-141efd5bfc84",
+        "raw_name": "ETHAN",
+        "dual": false,
+        "forced": false
+      }
+    },
+    {
+      "id": "f8808026-56cb-4217-bccc-606956e5021b",
+      "content": {
+        "type": "Parenthetical",
+        "text": "(quietly)"
+      }
+    },
+    {
+      "id": "3fb1ccf5-a32f-45d2-bb8f-ee67085a8394",
+      "content": {
+        "type": "Dialogue",
+        "speaker": "19a9b805-4a41-4ab1-ace7-141efd5bfc84",
+        "text": "Who are you?"
+      }
+    },
+    {
+      "id": "50ff5e2b-b5ca-4a21-93b5-261dc1775309",
+      "content": {
+        "type": "Character",
+        "id": "a5cf8b4e-f4dd-4d9f-91f3-57eab127d2ce",
+        "raw_name": "LUNA",
+        "dual": false,
+        "forced": false
+      }
+    },
+    {
+      "id": "eed8aa2f-d24f-4874-bdc6-8924fec5b8c0",
+      "content": {
+        "type": "Dialogue",
+        "speaker": "a5cf8b4e-f4dd-4d9f-91f3-57eab127d2ce",
+        "text": "I found the letter you left on the train ten years ago."
+      }
+    },
+    {
+      "id": "bdf666c5-0641-4c51-afa5-da16dddd89fc",
+      "content": {
+        "type": "Character",
+        "id": "19a9b805-4a41-4ab1-ace7-141efd5bfc84",
+        "raw_name": "ETHAN",
+        "dual": false,
+        "forced": false
+      }
+    },
+    {
+      "id": "606f43b9-83e1-42ec-b245-8bfa496caa97",
+      "content": {
+        "type": "Dialogue",
+        "speaker": "19a9b805-4a41-4ab1-ace7-141efd5bfc84",
+        "text": "No."
+      }
+    },
+    {
+      "id": "d1edf95e-c3bc-4dea-bd12-ea15563bb123",
+      "content": {
+        "type": "Transition",
+        "text": "CUT TO:",
+        "forced": false
+      }
+    },
+    {
+      "id": "fad257a0-ab1a-45e4-b62f-0da93614c837",
+      "content": {
+        "type": "SceneHeading",
+        "text": "EXT. STATION - NIGHT",
+        "forced": false
+      }
+    },
+    {
+      "id": "b3486713-f8cf-4772-8c34-3cc58b3a3214",
+      "content": {
+        "type": "Character",
+        "id": "a8615073-0b7d-4c91-bbcb-e1f038614960",
+        "raw_name": "McClane",
+        "dual": false,
+        "forced": true
+      }
+    },
+    {
+      "id": "79a17f37-6aba-4d68-8896-9ace4dc55a70",
+      "content": {
+        "type": "Dialogue",
+        "speaker": "a8615073-0b7d-4c91-bbcb-e1f038614960",
+        "text": "The next train leaves at 10:45. It costs $19."
+      }
+    },
+    {
+      "id": "5e47d3d4-7099-4c4f-bd9e-7f467eb9185d",
+      "content": {
+        "type": "Note",
+        "text": "Internal note; never narrated."
+      }
+    }
+  ],
+  "characters": [
+    {
+      "id": "19a9b805-4a41-4ab1-ace7-141efd5bfc84",
+      "display_name": "ETHAN",
+      "aliases": [],
+      "color": "Blue",
+      "voice": "am_adam",
+      "muted_for_rehearsal": false,
+      "voice_speed": 1.0,
+      "stage_x": -0.56,
+      "stage_y": 0.44
+    },
+    {
+      "id": "a5cf8b4e-f4dd-4d9f-91f3-57eab127d2ce",
+      "display_name": "LUNA",
+      "aliases": [],
+      "color": "Coral",
+      "voice": "af_heart",
+      "muted_for_rehearsal": false,
+      "voice_speed": 1.0,
+      "stage_x": 0.56,
+      "stage_y": 0.44
+    },
+    {
+      "id": "a8615073-0b7d-4c91-bbcb-e1f038614960",
+      "display_name": "McClane",
+      "aliases": [],
+      "color": "Emerald",
+      "voice": "am_michael",
+      "muted_for_rehearsal": false,
+      "voice_speed": 1.0,
+      "stage_x": -0.26,
+      "stage_y": 0.62
+    }
+  ],
+  "scene_meta": {
+    "11609524-f34c-4cce-bfb5-e7a1356449bc": {
+      "summary": "Ethan meets Luna on a rain-soaked platform and learns she found his lost letter."
+    },
+    "fad257a0-ab1a-45e4-b62f-0da93614c837": {
+      "summary": "Outside the station, McClane announces the departure time and fare for the last train."
+    }
+  },
+  "narration": {
+    "narrator_voice": "bm_george",
+    "read_action": true,
+    "read_headings": false,
+    "speed": 1.0,
+    "stereo_stage_enabled": true,
+    "room_ambience": 0.22,
+    "narrator_stage_x": 0.0,
+    "narrator_stage_y": 0.26
+  },
+  "pronunciation_overrides": []
+}
