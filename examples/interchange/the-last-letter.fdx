@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<FinalDraft DocumentType="Script" Template="No" Version="1">
+  <Content>
+    <Paragraph Type="Scene Heading" Number="1">
+      <Text>INT. EMPTY STATION - NIGHT</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>A clock ticks above the platform. The rain grows louder.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ETHAN</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Is anyone here?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>LUNA (O.S.)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Wait!</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ETHAN</Text>
+    </Paragraph>
+    <Paragraph Type="Parenthetical">
+      <Text>(quietly)</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Who are you?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>LUNA</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I found the letter you left on the train ten years ago.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>ETHAN</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No.</Text>
+    </Paragraph>
+    <Paragraph Type="Transition">
+      <Text>CUT TO:</Text>
+    </Paragraph>
+    <Paragraph Type="Scene Heading">
+      <Text>EXT. STATION - NIGHT</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>McClane</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>The next train leaves at 10:45. It costs $19.</Text>
+    </Paragraph>
+  </Content>
+  <TitlePage>
+    <Content>
+      <Paragraph Type="General">
+        <Text>The Last Letter</Text>
+      </Paragraph>
+      <Paragraph Type="General">
+        <Text>Written by Story Loom Sample</Text>
+      </Paragraph>
+    </Content>
+  </TitlePage>
+</FinalDraft>
