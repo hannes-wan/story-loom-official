@@ -70,6 +70,24 @@ print("Basic FDX: scene 1, one unnumbered scene, McClane dialogue, author note o
 PY
 ```
 
+## Read the scene numbers back in a second workflow
+
+If a call sheet refers to scene 1, a matching slugline alone is easy to mistake for a match. Try converting the supplied Fountain file with [Screenplain 0.12.0](https://pypi.org/project/screenplain/0.12.0/). Run `screenplain the-last-letter.fountain screenplain.fdx` in the same directory as the samples, then compare the FDX files:
+
+```sh
+python3 - <<'PY'
+import xml.etree.ElementTree as ET
+
+for filename in ("the-last-letter.fdx", "screenplain.fdx"):
+    print(filename)
+    for scene in ET.parse(filename).findall("./Content/Paragraph[@Type='Scene Heading']"):
+        heading = "".join(part.text or "" for part in scene.findall("Text"))
+        print("  ", scene.get("Number", "(unnumbered)"), heading)
+PY
+```
+
+In this sample, the Story Loom export reports `1` for the empty station and leaves the exterior unnumbered. The Screenplain export leaves both unnumbered. All 17 body paragraphs match in type, order and text, including `LUNA (O.S.)` and the parenthetical `(quietly)`. Before distributing sides, have the recipient read one numbered scene and one deliberately unnumbered scene back against the breakdown.
+
 ## Apply the check to your own draft
 
 1. Keep the editable draft. If collaborators need the note, send a reviewed Fountain copy or a separate note keyed to the relevant scene. Read the Fountain text before sharing it because the file itself contains any author notes it preserves.
