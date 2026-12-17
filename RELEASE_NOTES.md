@@ -1,9 +1,8 @@
 **Story Loom Community Edition is free to download and use.**
 
-Story Loom improves X11 compatibility and reduces the Linux AppImage download size.
+Reliability and audio-engine hardening for Story Loom offline screenplay editing, Kokoro table reads, and PDF/WAV export.
 
-- The AppImage includes the keyboard runtime it needs to launch on X11 without a separately installed X11 keyboard library.
-- The AppImage uses lossless Zstandard compression.
-- Open a Fountain screenplay and rehearse it with the built-in local voices in the offline table read workspace.
+- Eliminated double PCM disk reads in offline Kokoro voice table reads and Virtual Roundtable synthesis while enforcing strict ONNX archive bounds and local model verification.
+- Upgraded Fountain and FDX screenplay persistence plus Courier Prime PDF and WAV export to bounded atomic regular-file IO across Windows, macOS, and Linux.
 
 For features and platform downloads, see the official [Story Loom product page](https://hannes-software.com/story-loom/).
